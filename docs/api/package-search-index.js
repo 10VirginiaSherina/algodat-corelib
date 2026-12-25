@@ -1,1 +1,0 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"corelib.exception"},{"l":"corelib.graph"},{"l":"corelib.linkedlist"},{"l":"corelib.queue"},{"l":"corelib.sorting"},{"l":"corelib.stack"},{"l":"corelib.tree"}];updateSearchResults();
