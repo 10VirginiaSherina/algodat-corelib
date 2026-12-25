@@ -1,2 +1,6 @@
-out/
+﻿out/
+docs/api/
 *.class
+*.log
+.DS_Store
+Thumbs.db
