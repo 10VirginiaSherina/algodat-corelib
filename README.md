@@ -8,34 +8,34 @@ Built as a self-contained coursework library in **corelib** where every module f
 
 ### Structures
 
-| Structure | Package | Order / Mode | Underlying Design | Docs |
-| :--- | :--- | :--- | :--- | :--- |
-| `EmptyStructureException` | `corelib.exception` | Guard | Unchecked `RuntimeException` for empty states | [README](src/corelib/exception/README.md) |
-| `SinglyLinkedList<T>` | `corelib.linkedlist` | Linear | Forward `Node<E>` chain (`head`, `size`, `sama`) | [README](src/corelib/linkedlist/README.md) |
-| `DoublyLinkedList<T>` | `corelib.linkedlist` | Bidirectional | `Node<E>` with `prev`/`next` (`head`, `tail`, `size`) | [README](src/corelib/linkedlist/README.md) |
-| `CircularSinglyLinkedList<T>` | `corelib.linkedlist` | Circular | `tail.next == head` with `rotate` | [README](src/corelib/linkedlist/README.md) |
-| `CircularDoublyLinkedList<T>` | `corelib.linkedlist` | Circular Bi-dir | `tail.next == head` & `head.prev == tail` | [README](src/corelib/linkedlist/README.md) |
-| `LinkedQueue<T>` | `corelib.queue` | FIFO | Linked nodes for sequential enqueue/dequeue | [README](src/corelib/queue/README.md) |
-| `CircularArrayQueue<T>` | `corelib.queue` | FIFO Circular | Array wrap-around (`depan`, `belakang`, `jumlah`, `perbesar`) | [README](src/corelib/queue/README.md) |
-| `DoublyLinkedQueue<T>` | `corelib.queue` | Deque | Doubly linked nodes (`depan`, `belakang`, `jumlah`) | [README](src/corelib/queue/README.md) |
-| `PriorityQueue<T>` | `corelib.queue` | Priority (min) | Array-backed `cariIndeksTerkecil` selection | [README](src/corelib/queue/README.md) |
-| `LinkedStack<T>` | `corelib.stack` | LIFO | Linked nodes for push/pop/peek | [README](src/corelib/stack/README.md) |
-| `ArrayStack<T>` | `corelib.stack` | LIFO | Dynamic array (`atas`, `data`) + `ExpressionConverter` | [README](src/corelib/stack/README.md) |
-| `BinaryTree<T>` | `corelib.tree` | BST | Recursive `Node<E>` (`root`, `size`, `insertRekursif`, `removeRekursif`) | [README](src/corelib/tree/README.md) |
-| `WeightedGraph<T>` | `corelib.graph` | Directed / Undirected | Adjacency list (`vertices`, `adj`, `jumlahVertex`) | [README](src/corelib/graph/README.md) |
+| Structure | Docs |
+| :--- | :--- |
+| `EmptyStructureException` | [README](src/corelib/exception/README.md) |
+| `SinglyLinkedList<T>` | [README](src/corelib/linkedlist/README.md) |
+| `DoublyLinkedList<T>` | [README](src/corelib/linkedlist/README.md) |
+| `CircularSinglyLinkedList<T>` | [README](src/corelib/linkedlist/README.md) |
+| `CircularDoublyLinkedList<T>` | [README](src/corelib/linkedlist/README.md) |
+| `LinkedQueue<T>` | [README](src/corelib/queue/README.md) |
+| `CircularArrayQueue<T>` | [README](src/corelib/queue/README.md) |
+| `DoublyLinkedQueue<T>` | [README](src/corelib/queue/README.md) |
+| `PriorityQueue<T>` | [README](src/corelib/queue/README.md) |
+| `LinkedStack<T>` | [README](src/corelib/stack/README.md) |
+| `ArrayStack<T>` | [README](src/corelib/stack/README.md) |
+| `BinaryTree<T>` | [README](src/corelib/tree/README.md) |
+| `WeightedGraph<T>` | [README](src/corelib/graph/README.md) |
 
 ### Algorithms
 
-| Algorithm | Entry Point | Input Types | Time (worst) | Extra Space | Docs |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| Bubble Sort | `Sorter.bubbleSort` | `int[]`, `T[]` | `O(n^2)` | `O(1)` | [README](src/corelib/sorting/README.md) |
-| Selection Sort | `Sorter.selectionSort` | `int[]`, `T[]` | `O(n^2)` | `O(1)` | [README](src/corelib/sorting/README.md) |
-| Insertion Sort | `Sorter.insertionSort` | `int[]`, `T[]` | `O(n^2)` | `O(1)` | [README](src/corelib/sorting/README.md) |
-| Merge Sort | `Sorter.mergeSort` | `int[]`, `T[]` | `O(n log n)` | `O(n)` | [README](src/corelib/sorting/README.md) |
-| Quick Sort | `Sorter.quickSort` | `int[]`, `T[]` | `O(n^2)` | `O(log n)` avg | [README](src/corelib/sorting/README.md) |
-| Heap Sort | `Sorter.heapSort` | `int[]`, `T[]` | `O(n log n)` | `O(1)` | [README](src/corelib/sorting/README.md) |
-| BFS / DFS | `WeightedGraph.bfs` / `dfs` | Vertex `T` | `O(V + E)` | `O(V)` | [README](src/corelib/graph/README.md) |
-| Dijkstra | `WeightedGraph.shortestPath` | Vertex `T` | `O(V^2 + E)` | `O(V)` | [README](src/corelib/graph/README.md) |
+| Algorithm | Description | Docs |
+| :--- | :--- | :--- |
+| Bubble Sort | Adjacent swaps in `Sorter.bubbleSort` with early exit via `tukarTerjadi` | [README](src/corelib/sorting/README.md) |
+| Selection Sort | Picks the minimum element per pass using `idxMin` and `tukar` | [README](src/corelib/sorting/README.md) |
+| Insertion Sort | Shifts sorted elements right to place `kunci` in `Sorter.insertionSort` | [README](src/corelib/sorting/README.md) |
+| Merge Sort | Divide-and-conquer sorting via `salinInt`/`salinGeneric` and `gabungInt`/`gabungGeneric` | [README](src/corelib/sorting/README.md) |
+| Quick Sort | Partition-based sorting in `quickSortInt` and `quickSortGeneric` | [README](src/corelib/sorting/README.md) |
+| Heap Sort | Max-heap extraction backed by `heapifyInt` and `heapifyGeneric` | [README](src/corelib/sorting/README.md) |
+| BFS / DFS | Level-order `bfs` with `antrean`/`dikunjungi` and recursive `dfsRekursif` | [README](src/corelib/graph/README.md) |
+| Dijkstra | Shortest-path search in `WeightedGraph.shortestPath` using `INF`, `jarak`, and `selesai` | [README](src/corelib/graph/README.md) |
 
 ## Repository Layout
 
